@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karthik J | Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Karthik<span> J</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="gallery.html">My Gallery</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="animate-text">Hi, I'm Karthik J</h1>
+            <p>CS Engineering Student | AI Workflow Automation | Java & Linux</p>
+            <div class="cta-buttons">
+                <a href="about.html" class="btn primary-btn">Learn More</a>
+                <a href="contact.html" class="btn secondary-btn">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-work">
+        <h2 class="section-title">Featured Work</h2>
+        <div class="work-grid">
+            <div class="work-item">
+                <img src="https://via.placeholder.com/350x200" alt="Project 1">
+                <div class="work-info">
+                    <h3>Project One</h3>
+                    <p>Web Development</p>
+                    <a href="#" class="btn small-btn">View Project</a>
+                </div>
+            </div>
+            <div class="work-item">
+                <img src="https://via.placeholder.com/350x200" alt="Project 2">
+                <div class="work-info">
+                    <h3>Project Two</h3>
+                    <p>UI/UX Design</p>
+                    <a href="#" class="btn small-btn">View Project</a>
+                </div>
+            </div>
+            <div class="work-item">
+                <img src="https://via.placeholder.com/350x200" alt="Project 3">
+                <div class="work-info">
+                    <h3>Project Three</h3>
+                    <p>Mobile App Development</p>
+                    <a href="#" class="btn small-btn">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill">
+                <div class="skill-name">AI Workflow Automation (n8n)</div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 85%;"></div>
+                </div>
+                <div class="skill-percent">85%</div>
+            </div>
+            <div class="skill">
+                <div class="skill-name">Prompt Engineering</div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 80%;"></div>
+                </div>
+                <div class="skill-percent">80%</div>
+            </div>
+            <div class="skill">
+                <div class="skill-name">Java</div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 75%;"></div>
+                </div>
+                <div class="skill-percent">75%</div>
+            </div>
+            <div class="skill">
+                <div class="skill-name">Linux</div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 70%;"></div>
+                </div>
+                <div class="skill-percent">70%</div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h2>About Me</h2>
+                <p>I'm a passionate web developer dedicated to creating beautiful, functional websites and applications.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/karthik-j-051540334?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Steeezzy" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-section links">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="gallery.html">My Gallery</a></li>
+                    <li><a href="contact.html">Contact Me</a></li>
+                    <li><a href="signup.html">Sign Up</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h2>Contact Info</h2>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Koothattukulam, Kerala</li>
+                    <li><i class="fas fa-phone"></i> +91 9947290057</li>
+                    <li><i class="fas fa-envelope"></i> karthiknedumalayil@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Karthik J. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple animation for menu toggle
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('nav').classList.toggle('active');
+        });
+
+        // Animation for text
+        const animateText = document.querySelector('.animate-text');
+        animateText.classList.add('animate');
+    </script>
+</body>
+</html>
